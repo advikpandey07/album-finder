@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Album Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span class="logo"><i></i>Album Finder</span>
+    
+  </nav>
+
+  <header>
+    <h1>Find every album<br><em>you love.</em></h1>
+    <p>Type an artist. Get their whole discography.</p>
+
+    <form id="search">
+      <input id="query" type="search" placeholder="Search for an artist" aria-label="Artist name" autocomplete="off" required>
+      <button class="primary">Search</button>
+    </form>
+    <div id="ideas" class="ideas"></div>
+    <div id="artists" class="ideas" aria-label="Matching artists"></div>
+
+  </header>
+
+  <main>
+    <p id="message" role="status"></p>
+    <section id="results" hidden>
+      <div class="artist">
+        <div><h2 id="name"></h2><p id="count"></p></div>
+        <div class="tabs" role="group" aria-label="Release type">
+          <button data-type="album">Albums</button>
+          <button data-type="single">Singles &amp; EPs</button>
+        </div>
+      </div>
+      <div id="grid"></div>
+    </section>
+  </main>
+
+  <footer>Music data and artwork from Apple’s iTunes Search API · Not affiliated with Apple or Spotify</footer>
+  <script src="script.js"></script>
+</body>
+</html>

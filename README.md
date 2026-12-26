@@ -16,8 +16,10 @@ Search any artist, browse their albums and singles, and open one in Spotify to s
 ## Screenshots
 *Captured with sample data and placeholder artwork.*
 
-# Results <img width="1280" height="900" alt="results" src="https://github.com/user-attachments/assets/ec470e7b-ce4f-4d41-902e-311f5e06bfb3" />
-# Result on Mobile <img width="390" height="844" alt="mobile" src="https://github.com/user-attachments/assets/2d1fdcba-f945-4828-b965-25d59d57e88e" />
+# Result <img width="1280" height="900" alt="results" src="https://github.com/user-attachments/assets/ec470e7b-ce4f-4d41-902e-311f5e06bfb3" />
+
+# Result on Mobile 
+<img width="390" height="844" alt="mobile" src="https://github.com/user-attachments/assets/2d1fdcba-f945-4828-b965-25d59d57e88e" />
 
 
 ## Workflow

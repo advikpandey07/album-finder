@@ -67,8 +67,8 @@ Data and artwork from the [iTunes Search API](https://performance-partners.apple
 Artwork belongs to its owners. Not affiliated with Apple or Spotify.
 
 ## License
-[MIT](
-MIT License
+
+[MIT License]
 
 Copyright (c) 2026 
 

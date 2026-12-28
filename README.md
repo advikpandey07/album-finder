@@ -3,6 +3,9 @@
 Search any artist, browse their albums and singles, and open one in Spotify to save it.
 **No API keys, no login, no installation.** Plain HTML, CSS and JavaScript.
 
+# Website
+https://album-finder-nine.vercel.app/
+
 # Home screen <img width="1280" height="900" alt="home" src="https://github.com/user-attachments/assets/20137f4e-a219-4dbb-9fb3-7413f75de6c7" />
 
 
